@@ -1,0 +1,1 @@
+All the games from scratchviews.com are downloaded for archive usage. We accept scratch game requests outside of scratch views so please contact us if you would like a request. Some files are too big and cannot be downloaded to GitHub.
